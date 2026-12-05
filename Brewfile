@@ -20,6 +20,7 @@ brew "ncdu"
 # cask "rar"
 
 # Git
+brew "gh"
 brew "lazygit"
 brew "git-quick-stats"
 brew "git-sizer"
