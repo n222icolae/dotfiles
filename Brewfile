@@ -22,8 +22,8 @@ brew "ncdu"
 # Git
 brew "gh"
 brew "lazygit"
-brew "git-quick-stats"
-brew "git-sizer"
+# brew "git-quick-stats"
+# brew "git-sizer"
 brew "pre-commit"
 
 # Kubernetes
@@ -36,6 +36,10 @@ brew "kustomize"
 
 # Containers
 brew "podman"
+
+# VMs
+cask "vagrant"
+cask "vagrant-vmware-utility"
 
 # IaC: opentofu and terragrunt are installed via mise
 
