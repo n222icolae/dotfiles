@@ -22,6 +22,7 @@ export EDITOR='nvim'
 
 # kubectl
 alias k=kubectl
+alias docker=podman
 
 # mise
 eval "$(mise activate zsh)"

@@ -61,7 +61,7 @@ nvim "+checkhealth mason"
 
 ## Troubleshooting
 
-- "not in the sudoers file" when installing casks: no admin rights. Install into `~/Applications` and rerun `./install.sh`. `docker-desktop` always needs admin.
+- "not in the sudoers file" when installing casks: no admin rights. Install into `~/Applications` and rerun `./install.sh`.
 
   ```sh
   brew install --cask --appdir=~/Applications ghostty sublime-text

@@ -35,7 +35,7 @@ brew "helmfile"
 brew "kustomize"
 
 # Containers
-# cask "docker-desktop"
+brew "podman"
 
 # IaC: opentofu and terragrunt are installed via mise
 
