@@ -24,6 +24,9 @@ export EDITOR='nvim'
 alias k=kubectl
 alias docker=podman
 
+# podman: point docker-API clients (k3d etc.) at the podman machine socket
+export DOCKER_HOST="unix://${TMPDIR%/}/podman/podman-machine-default-api.sock"
+
 # mise
 eval "$(mise activate zsh)"
 
