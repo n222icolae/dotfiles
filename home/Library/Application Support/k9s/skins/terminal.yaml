@@ -1,18 +1,17 @@
-# Uses the terminal's ANSI palette, so it follows the terminal theme
 foreground: &foreground default
 background: &background default
-black: &black black
-grey: &grey gray
-blue: &blue navy
-blue_light: &blue_light blue
-green: &green green
-green_light: &green_light lime
-yellow: &yellow olive
-yellow_light: &yellow_light yellow
-red: &red maroon
-purple: &purple fuchsia
-cyan: &cyan teal
-cyan_light: &cyan_light aqua
+black: &black "#0d1117"
+grey: &grey "#6e7681"
+blue: &blue "#58a6ff"
+blue_light: &blue_light "#79c0ff"
+green: &green "#3fb950"
+green_light: &green_light "#56d364"
+yellow: &yellow "#d29922"
+yellow_light: &yellow_light "#e3b341"
+red: &red "#ff7b72"
+purple: &purple "#d2a8ff"
+cyan: &cyan "#39c5cf"
+cyan_light: &cyan_light "#56d4dd"
 k9s:
   body:
     fgColor: *foreground
@@ -43,7 +42,7 @@ k9s:
   frame:
     border:
       fgColor: *grey
-      focusColor: *blue_light
+      focusColor: *blue
     menu:
       fgColor: *grey
       keyColor: *yellow_light
